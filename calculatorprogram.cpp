@@ -11,10 +11,10 @@ cout << "Enter second number: ";
 cin >> num2;
 cout << "Enter either + - * / or % ";
 cin >> symbol;
+   
 //using if statements
 if (symbol == '+')
-{
-   
+{  
    cout << "Added numbers are: " << num1 + num2; 
 } else if (symbol == '-' )
 {
@@ -56,7 +56,6 @@ case '*':
      cout << "Added numbers are: " << results;
     break;
 case '%':
-    /* code */
      results = fmod(num1, num2);
      cout << "(Modulo operator) The Reminder is : " << results;
     break;
