@@ -2,8 +2,10 @@
 #include <cmath>
 int main(){
 using namespace std;
+   //declare
 double num1, num2, results; 
 char symbol; 
+   //define
 cout << "hello World" << '\n';
 cout << "Enter first number: ";
 cin >> num1;
@@ -11,6 +13,7 @@ cout << "Enter second number: ";
 cin >> num2;
 cout << "Enter either + - * / or % ";
 cin >> symbol;
+ //initialise
    
 //using if statements
 if (symbol == '+')
